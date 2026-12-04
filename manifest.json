@@ -1,0 +1,35 @@
+{
+  "id": "./",
+  "name": "Family Medicine QBank — بنك أسئلة طب الأسرة",
+  "short_name": "FM QBank",
+  "description": "Comprehensive Family Medicine QBank (5,183 real questions across 9 medical references) with Chapter/Topic study, Book study, Iraqi Competitive & Arab Board simulations, and Spaced Repetition.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["education", "medical"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
